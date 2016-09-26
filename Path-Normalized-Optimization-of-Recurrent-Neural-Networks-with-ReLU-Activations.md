@@ -1,3 +1,8 @@
+The paper is [here](https://arxiv.org/pdf/1605.07154v1.pdf)
+
+*Note*:
+It seems like no one has implemented this optimizer so far, so it would be "novel" if we could implement it. Also, implementation shouldn't be too hard. Anyone interested? 
+
 # How to analyze the parameter-space geometry of recurrent neural networks (RNNs)
 
 Observations:
@@ -5,9 +10,13 @@ Observations:
 - A choice of geometry is represented by a choice of complexity measure or “norm” (some measure of magnitude on functions, not on weights)
 ## Answer
 Step1: By investigating which transofrmation is invariant to an objective function. (this invariant transformation can be found by using Theorem 1 in the paper) 
+
 "The above theorem shows that there are many transformations under which RNNs represent the same function....Therefore, we would like to have optimization algorithms that are invariant to these transformations and in order to do so, we need to look at measures that are invariant to such mappings."
+
 Step2: After finding such invariant transformation,  we want to find an optimization algorithm that are invariant to these transformation.
+
 Step3: In order to do so, we need to look at measure that are invariant to such mappings.
+
 Step4: That measure is "path-norm" 
 
 # What is path-norm?
@@ -34,5 +43,4 @@ Answer: It was a linear transformation on weights.
 
 50min up to here. 
 
-https://arxiv.org/pdf/1605.07154v1.pdf
-https://arxiv.org/pdf/1506.02617v1.pdf
+"I wonder how this compares to batch normalization, which tends to enforce a per unit L2 regularization."
